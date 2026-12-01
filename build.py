@@ -157,7 +157,7 @@ def page(title, description, path, body, schema=None, og_type="website", extra_h
   <div class="wrap">
     <p class="foot-brand">{LOGO}</p><p class="foot-tag">{esc(SITE["tagline_brand"])}</p>
     <p class="foot-ded"><a href="https://puroge.com/story/">{esc(SITE['dedication'])}</a></p>
-    <p class="foot-links"><a href="{url()}">Journal</a> · <a href="{url('about/')}">About</a> · <a href="{SITE['shop_url']}">puroge.com</a> · <a href="{url('feed.xml')}">RSS</a></p>
+    <p class="foot-links"><a href="{url()}">Journal</a> · <a href="{url('about/')}">About</a> · <a href="{SITE['shop_url']}">puroge.com</a> · <a href="{url('feed.xml')}">RSS</a> · <a href="mailto:pure@puroge.com">pure@puroge.com</a></p>
     <p class="foot-small">© {date.today().year} Purogé. Some shop links may earn a commission at no cost to you.</p>
   </div>
 </footer>
