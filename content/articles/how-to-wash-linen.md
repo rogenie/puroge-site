@@ -14,7 +14,7 @@ quick_answer: >
   How to wash linen: machine wash it on a gentle cycle at 30°C (cold to cool) with a mild detergent
   that has no bleach, use a low spin, and never wring it. Line dry in the shade or tumble on low and
   remove it while slightly damp. Iron damp, then store it hung or folded in a cool, dry place.
-related: [why-humans-should-wear-sustainable-clothing, how-to-keep-linen-from-wrinkling, is-linen-good-for-travel]
+related: [why-humans-should-wear-sustainable-clothing, how-to-keep-linen-from-wrinkling, is-linen-good-for-travel, cost-per-wear]
 sources:
   - https://allianceflaxlinenhemp.eu/en/flax-performance-and-properties/washing-linen-care-advice
   - https://cfda.com/resources/materials-hub/article/fiber-guide-flax-linen/

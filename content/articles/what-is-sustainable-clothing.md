@@ -15,7 +15,7 @@ quick_answer: >
   as long as possible. In practice that means four things: a lower-impact fiber, construction that lasts,
   fair and safe working conditions, and a sensible end of life. The garment you keep and wear for years
   is the most sustainable one.
-related: [why-humans-should-wear-sustainable-clothing, is-polyester-bad-for-you, where-is-linen-made]
+related: [why-humans-should-wear-sustainable-clothing, is-polyester-bad-for-you, where-is-linen-made, cost-per-wear]
 sources:
   - https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/textiles-material-specific-data
   - https://www.textileexchange.org/resources/materials-market-report-2025/
