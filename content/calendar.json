@@ -123,15 +123,19 @@
       "title": "Can You Wear Linen in Winter?",
       "primary_keyword": "can you wear linen in winter",
       "angle": "Layering, heavier weights and darker colors; covers the off-season search dip.",
-      "status": "todo"
+      "status": "published",
+      "url": "https://puroge.com/journal/can-you-wear-linen-in-winter/",
+      "published": "2026-12-13"
     },
     {
       "date": "2026-12-09",
       "slug": "natural-fabrics-for-sensitive-skin",
-      "title": "Natural Fabrics for Sensitive Skin",
+      "title": "Best Fabric for Sensitive Skin: Natural Fibers and What to Look For",
       "primary_keyword": "best fabric for sensitive skin",
       "angle": "What to look for on the label; no medical claims, defer to dermatologists.",
-      "status": "todo"
+      "status": "published",
+      "url": "https://puroge.com/journal/natural-fabrics-for-sensitive-skin/",
+      "published": "2026-12-13"
     },
     {
       "date": "2026-12-11",
@@ -139,7 +143,9 @@
       "title": "Does Linen Get Softer Over Time?",
       "primary_keyword": "does linen get softer",
       "angle": "Why flax relaxes with washing and wear, how long it takes, and what 'stonewashed' and 'prewashed' finishes do.",
-      "status": "todo"
+      "status": "published",
+      "url": "https://puroge.com/journal/does-linen-get-softer/",
+      "published": "2026-12-13"
     },
     {
       "date": "2026-12-14",
@@ -171,6 +177,54 @@
       "title": "Is Linen Breathable? What Makes a Fabric Breathe",
       "primary_keyword": "is linen breathable",
       "angle": "Air permeability, moisture uptake and drying speed explained; how weave and weight change the answer.",
+      "status": "todo"
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "does-linen-shrink",
+      "title": "Does Linen Shrink? How to Keep It True to Size",
+      "primary_keyword": "does linen shrink",
+      "angle": "Why flax shrinks (heat, agitation, first wash), what prewashed means, and how to wash and dry to keep the fit.",
+      "status": "todo"
+    },
+    {
+      "date": "2026-12-25",
+      "slug": "linen-vs-hemp",
+      "title": "Linen vs. Hemp: How the Two Bast Fibers Compare",
+      "primary_keyword": "linen vs hemp",
+      "angle": "Feel, durability, breathability, pilling and growing footprint of flax vs. hemp, from textile studies.",
+      "status": "todo"
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "why-is-linen-so-expensive",
+      "title": "Why Is Linen So Expensive?",
+      "primary_keyword": "why is linen so expensive",
+      "angle": "Flax's small share of world fiber, slow harvesting and retting, hard spinning, and what the price buys in cost per wear.",
+      "status": "todo"
+    },
+    {
+      "date": "2026-12-30",
+      "slug": "natural-fiber-capsule-wardrobe",
+      "title": "How to Build a Natural-Fiber Capsule Wardrobe for Work and Travel",
+      "primary_keyword": "natural fiber capsule wardrobe",
+      "angle": "Few pieces in linen, wool and cotton that cover office days and trips; fiber choice by role, not by trend.",
+      "status": "todo"
+    },
+    {
+      "date": "2027-01-01",
+      "slug": "what-does-oeko-tex-mean",
+      "title": "What Does OEKO-TEX Certified Mean?",
+      "primary_keyword": "what does oeko-tex mean",
+      "angle": "STANDARD 100 vs. MADE IN GREEN, product classes, how to check a label number, and what the label does not promise.",
+      "status": "todo"
+    },
+    {
+      "date": "2027-01-04",
+      "slug": "how-to-remove-stains-from-linen",
+      "title": "How to Remove Stains From Linen",
+      "primary_keyword": "how to remove stains from linen",
+      "angle": "Coffee, wine, oil, sweat and deodorant marks on linen; cool water first, no chlorine bleach on color, test a seam.",
       "status": "todo"
     }
   ]
