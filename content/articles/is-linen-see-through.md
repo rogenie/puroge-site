@@ -15,7 +15,7 @@ quick_answer: >
   Sheerness depends on weight (GSM), how tightly the yarns are woven, and color, not on linen itself.
   Lightweight linen suits relaxed shirts; trousers and unlined dresses need a medium weight or a
   tighter weave. Hold it to a window to check.
-related: [why-humans-should-wear-sustainable-clothing, are-linen-pants-appropriate-for-work, how-to-keep-linen-from-wrinkling]
+related: [why-humans-should-wear-sustainable-clothing, are-linen-pants-appropriate-for-work, how-to-keep-linen-from-wrinkling, can-you-wear-linen-in-winter]
 sources:
   - https://www.nooteboomtextiles.com/blogs/technical-info/fabric-weight-explained-what-does-g-m-mean
   - https://courses.cit.cornell.edu/cuttingedge/sourcing_matl/10sourcing.html
