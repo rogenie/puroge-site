@@ -15,7 +15,7 @@ quick_answer: >
   Then choose a lightweight, open weave, a fit that leaves air between cloth and skin, and a light
   color. Heat-safety agencies recommend exactly that: lightweight, loose, breathable, light-colored
   clothing. Linen trousers and a linen top cover most client-facing days.
-related: [why-humans-should-wear-sustainable-clothing, are-linen-pants-appropriate-for-work, is-polyester-bad-for-you]
+related: [why-humans-should-wear-sustainable-clothing, are-linen-pants-appropriate-for-work, is-polyester-bad-for-you, is-linen-breathable]
 sources:
   - https://19january2025snapshot.epa.gov/climate-indicators/climate-change-indicators-heat-waves
   - https://dir.ca.gov/dosh/etools/08-006/EWP_workClothing.htm
