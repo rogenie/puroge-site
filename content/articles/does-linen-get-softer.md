@@ -15,7 +15,7 @@ quick_answer: >
   make new linen feel stiff; washing and wear gradually break that stiffness down. Stonewashed and
   enzyme-washed linen has been softened at the mill, so it starts soft. Wash cool, skip fabric
   softener, and wear it often.
-related: [why-humans-should-wear-sustainable-clothing, how-to-wash-linen, linen-vs-cotton]
+related: [why-humans-should-wear-sustainable-clothing, how-to-wash-linen, linen-vs-cotton, does-linen-shrink]
 sources:
   - https://cfda.com/resources/materials-hub/article/fiber-guide-flax-linen/
   - https://avesis.erciyes.edu.tr/publication/details/e0790a26-1331-4776-9a98-b665d7b249c6/oai

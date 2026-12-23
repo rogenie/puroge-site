@@ -193,7 +193,9 @@
       "title": "Does Linen Shrink? How to Keep It True to Size",
       "primary_keyword": "does linen shrink",
       "angle": "Why flax shrinks (heat, agitation, first wash), what prewashed means, and how to wash and dry to keep the fit.",
-      "status": "todo"
+      "status": "published",
+      "url": "https://puroge.com/journal/does-linen-shrink/",
+      "published": "2026-12-23"
     },
     {
       "date": "2026-12-25",
@@ -233,6 +235,46 @@
       "title": "How to Remove Stains From Linen",
       "primary_keyword": "how to remove stains from linen",
       "angle": "Coffee, wine, oil, sweat and deodorant marks on linen; cool water first, no chlorine bleach on color, test a seam.",
+      "status": "todo"
+    },
+    {
+      "date": "2027-01-06",
+      "slug": "is-linen-itchy",
+      "title": "Is Linen Itchy? Why Some Linen Feels Rough",
+      "primary_keyword": "is linen itchy",
+      "angle": "Fiber length, yarn hairiness, sizing and finish; how to judge softness in the shop, and how it changes with wear. No medical claims.",
+      "status": "todo"
+    },
+    {
+      "date": "2027-01-08",
+      "slug": "does-linen-stretch",
+      "title": "Does Linen Stretch? Fit, Bagging and Baggy Knees",
+      "primary_keyword": "does linen stretch",
+      "angle": "Flax's low elasticity, why trousers bag at knees and seat, how cut and a little ease help, and what elastane blends trade away.",
+      "status": "todo"
+    },
+    {
+      "date": "2027-01-11",
+      "slug": "is-viscose-a-natural-fiber",
+      "title": "Is Viscose a Natural Fiber? Rayon, Modal and Lyocell Explained",
+      "primary_keyword": "is viscose a natural fiber",
+      "angle": "Plant cellulose, chemically made; how FTC fiber names work, how viscose differs from linen and cotton, and what to check on a label.",
+      "status": "todo"
+    },
+    {
+      "date": "2027-01-13",
+      "slug": "what-shoes-to-wear-with-linen-pants",
+      "title": "What Shoes to Wear With Linen Pants for Work and Travel",
+      "primary_keyword": "what shoes to wear with linen pants",
+      "angle": "Shoes by hem, weight and setting for women and men: loafers, slingbacks, sandals, clean sneakers; office days and travel days.",
+      "status": "todo"
+    },
+    {
+      "date": "2027-01-15",
+      "slug": "linen-vs-silk",
+      "title": "Linen vs. Silk: Which Should You Wear, and When?",
+      "primary_keyword": "linen vs silk",
+      "angle": "Plant fiber vs. protein fiber on breathability, strength, care, drape and occasion, from textile studies.",
       "status": "todo"
     }
   ]
