@@ -15,7 +15,7 @@ quick_answer: >
   quick-drying, non-pilling and, untreated, biodegradable, but it creases. Blends trade some of that
   for softness or fewer wrinkles. Linen-cotton stays all plant fiber. Linen-viscose drapes but is
   weaker wet. Linen-polyester adds plastic and is harder to recycle.
-related: [why-humans-should-wear-sustainable-clothing, linen-vs-cotton, is-polyester-bad-for-you]
+related: [why-humans-should-wear-sustainable-clothing, linen-vs-cotton, is-polyester-bad-for-you, linen-vs-hemp]
 sources:
   - https://cfda.com/resources/materials-hub/article/fiber-guide-flax-linen/
   - https://govinfo.gov/content/pkg/GOVPUB-FT-PURL-LPS86207/pdf/GOVPUB-FT-PURL-LPS86207.pdf
