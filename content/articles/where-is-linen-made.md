@@ -15,7 +15,7 @@ quick_answer: >
   Belgium and the Netherlands. Most of that fiber is then spun into yarn in Asia, chiefly China, and
   garments are sewn almost anywhere. "European Flax" certifies where the fiber grew; "Made in USA"
   describes where the garment and its fabric were made.
-related: [why-humans-should-wear-sustainable-clothing, linen-vs-cotton, how-to-wash-linen]
+related: [why-humans-should-wear-sustainable-clothing, linen-vs-cotton, how-to-wash-linen, why-is-linen-so-expensive]
 sources:
   - https://allianceflaxlinenhemp.eu/en/flax-linen-hemp-economic-observatory/market-figures-flax-hemp-2023
   - https://cfda.com/resources/materials-hub/article/fiber-guide-flax-linen/
