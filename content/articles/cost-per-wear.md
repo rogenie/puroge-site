@@ -15,7 +15,7 @@ quick_answer: >
   cleaning and repairs for a truer number. An expensive piece is worth it when you will wear it often
   enough, for long enough, that its cost per wear drops below the cheaper option you would otherwise
   keep replacing.
-related: [why-humans-should-wear-sustainable-clothing, what-is-sustainable-clothing, how-to-wash-linen, why-is-linen-so-expensive]
+related: [why-humans-should-wear-sustainable-clothing, what-is-sustainable-clothing, how-to-wash-linen, why-is-linen-so-expensive, natural-fiber-capsule-wardrobe]
 sources:
   - https://www.bls.gov/news.release/cesan.htm
   - https://www.just-style.com/news/systemic-change-needed-to-tackle-wasteful-fashion/
