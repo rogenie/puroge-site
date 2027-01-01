@@ -15,7 +15,7 @@ quick_answer: >
   fine linen, silk or superfine merino, in a loose cut with soft seams. Dyes and finishes matter as
   much as fiber, so look for undyed or lightly dyed pieces and an OEKO-TEX label, wash new clothes
   first, and ask a dermatologist about persistent reactions.
-related: [why-humans-should-wear-sustainable-clothing, is-polyester-bad-for-you, how-to-wash-linen]
+related: [why-humans-should-wear-sustainable-clothing, is-polyester-bad-for-you, how-to-wash-linen, what-does-oeko-tex-mean]
 sources:
   - https://eczema.org/wp-content/uploads/Clothing-and-eczema-Apr-26-1.pdf
   - https://www.medicalnewstoday.com/articles/best-fabric-for-eczema

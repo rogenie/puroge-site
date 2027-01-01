@@ -15,7 +15,7 @@ quick_answer: >
   square (drying), iron (ironing), circle (professional cleaning). More dots mean more heat; a bar
   underneath means a gentler cycle; a cross means don't. In the US, the FTC requires one safe care
   method, plus warnings against anything that would cause harm.
-related: [why-humans-should-wear-sustainable-clothing, how-to-wash-linen, how-to-keep-linen-from-wrinkling]
+related: [why-humans-should-wear-sustainable-clothing, how-to-wash-linen, how-to-keep-linen-from-wrinkling, what-does-oeko-tex-mean]
 sources:
   - https://www.ginetex.net/userfiles/files/gin_bro_gb_rz_brochure_web.pdf
   - https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule
